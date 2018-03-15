@@ -4,4 +4,4 @@
 
 **Introduction**
 * [Home](https://github.com/JLSirvent/BWS_Pycoscope/wiki/Home/)
-* [Prerequesites and Installation ](https://github.com/JLSirvent/BWS_Pycoscope/wiki/Installation-and-usage)
+* [Prerequesites and Installation ](https://github.com/JLSirvent/BWS_Pycoscope/wiki/Prerequisites-and-Installation)
