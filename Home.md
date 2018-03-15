@@ -4,4 +4,4 @@
 
 **Introduction**
 * Home
-* Installation and usage
+* [Pre-requesites and Installation ](https://github.com/JLSirvent/BWS_Pycoscope/wiki/Installation-and-usage)
