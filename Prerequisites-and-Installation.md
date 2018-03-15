@@ -6,6 +6,6 @@ To properly run BWS_Pycoscope the following needs to be installed on the machine
 * IDE (for developers): [Pycharm](https://www.jetbrains.com/pycharm/download/)
 
 ## Installing Picoscope Python library bindings:
-After you have installed the PicoSDK driver package (see above), the Python installer can be used on the Windows CMD as follows (note that Python environment variable must be previously set):
+After you have installed the PicoSDK driver package (see above), the Python installer must be executed. For this you need to first download [picosdk-python-examples](https://github.com/picotech/picosdk-python-examples) and execute `setup.py` on the Windows CMD as follows (note that Python environment variable must be previously set):
 
 `python setup.py install`
